@@ -57,6 +57,7 @@ I take AI agents and LLMs to production (Azure, AWS, GCP, on-prem) · Kubernetes
 From [aircloud.com.pl/knowledge](https://aircloud.com.pl/knowledge), refreshed daily:
 
 <!-- LATEST-POSTS:START -->
+- [Agenci, skille i harnessy: co warto znać w 2026](https://aircloud.com.pl/knowledge/agenci-skille-harnessy/) · 2026-12-03
 - [Kto w Twojej organizacji może powiedzieć „nie wdrażamy”?](https://aircloud.com.pl/knowledge/kto-mowi-nie-wdrazamy/) · 2026-12-01
 - [Jak zbudowaliśmy aircloud.com.pl: szybko i pod AI](https://aircloud.com.pl/knowledge/jak-zbudowalismy-aircloud/) · 2026-11-26
 - [72 strony w 2,5 h. Co zostaje człowiekowi](https://aircloud.com.pl/knowledge/72-strony-w-2-5-h/) · 2026-11-24
