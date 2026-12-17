@@ -57,11 +57,11 @@ I take AI agents and LLMs to production (Azure, AWS, GCP, on-prem) · Kubernetes
 From [aircloud.com.pl/knowledge](https://aircloud.com.pl/knowledge), refreshed daily:
 
 <!-- LATEST-POSTS:START -->
+- [Krajowy plan PQC: 11 terminów i co zrobić teraz](https://aircloud.com.pl/knowledge/krajowy-plan-pqc/) · 2026-12-17
 - [NIS2: 10 dowodów technicznych przed 3.04.2027](https://aircloud.com.pl/knowledge/nis2-10-dowodow/) · 2026-12-15
 - [Agent z dostępem do danych firmy na smyczy](https://aircloud.com.pl/knowledge/agent-na-smyczy/) · 2026-12-10
 - [Najpierw specyfikacja, potem agenci AI](https://aircloud.com.pl/knowledge/spec-first/) · 2026-12-08
 - [Agenci, skille i harnessy: co warto znać w 2026](https://aircloud.com.pl/knowledge/agenci-skille-harnessy/) · 2026-12-03
-- [Kto w Twojej organizacji może powiedzieć „nie wdrażamy”?](https://aircloud.com.pl/knowledge/kto-mowi-nie-wdrazamy/) · 2026-12-01
 <!-- LATEST-POSTS:END -->
 
 ## Books and talks
